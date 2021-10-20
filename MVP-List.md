@@ -22,5 +22,7 @@ This is a clone of TeaWithStrangers - a social media application for making gath
 6. CSS - 2-3 days
 > * get canva images and match the website's aesthetic as closely as possible
 
+7. Production README - 0.5days
+
 
 
