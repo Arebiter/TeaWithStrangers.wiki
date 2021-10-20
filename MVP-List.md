@@ -19,5 +19,8 @@ This is a clone of TeaWithStrangers - a social media application for making gath
 > * lists events logged in user has joined/hosted
 > * gives the ability to edit user information - bonus
 
+6. CSS - 2-3 days
+> * get canva images and match the website's aesthetic as closely as possible
+
 
 
