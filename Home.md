@@ -4,7 +4,7 @@ Welcome to the TeaWithStrangers wiki!
 
 Live Link
 
-* MVP list
+* [MVP List](https://github.com/Arebiter/TeaWithStrangers/wiki/MVP-List)
 * Schema
 * Sample State
 * Frontend Routes and Components
