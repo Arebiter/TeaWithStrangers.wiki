@@ -4,7 +4,7 @@ Welcome to the TeaWithStrangers wiki!
 
 Live Link
 
-* 
+* MVP list
 * Schema
 * Sample State
 * Frontend Routes and Components
