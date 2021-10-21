@@ -37,6 +37,9 @@
 
 * index on **host_id, unique:true**
 * index on **city_id, unique: true**
+* **host_id** references **users table**
+* **city_id** references **cities**
+
 
 ## Cities
 
@@ -59,7 +62,11 @@ to keep track of users attending a teatime
 
 * index on **teatime_id, unique:true**
 * index on **user_id, unique: true**
+
 or?
+
 * index on **[teatime_id, user_id]. unique: true** - this would need to be a unique combination
+* **teatime_id** references **TeaTime**
+* **users_id** references **users table**
 
 
