@@ -7,17 +7,20 @@ This is a clone of TeaWithStrangers - a social media application for making gath
 > * users can only use the main functionality of the app after signing in -  joining/hosting a teatime
 > * users can search for available teatimes without logging in
 
-3. Teatimes - 2 days
+3. Teatimes - 3-4 days
 > * logged in users can join available teatimes
 > * users can view available teatimes
 > * logged in users can host a tea time
+> * hosts are able to create, update, delete teatimes (CRUD)
 
-4. Cities - 1 day
+4. Cities - 2 day
 > * users can search for teatimes by city
+> * premade list of cities to choose from, hosts are able to add cities when making a new teatime
 
 5. Users profile - 3 days
 > * lists events logged in user has joined/hosted
 > * gives the ability to edit user information - bonus
+> * users can review their hosts - bonus
 
 6. CSS - 2-3 days
 > * get canva images and match the website's aesthetic as closely as possible
