@@ -13,7 +13,7 @@ This is a clone of TeaWithStrangers - a social media application for making gath
 > * logged in users can host a tea time
 > * hosts are able to create, update, delete teatimes (CRUD)
 
-4. Cities - 2 day
+4. Cities - 2 days
 > * users can search for teatimes by city
 > * premade list of cities to choose from, hosts are able to add cities when making a new teatime
 
