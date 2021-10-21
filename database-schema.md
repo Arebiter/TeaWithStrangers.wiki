@@ -1,11 +1,7 @@
 # Database Schema
 
 
-
-
 ## Users Table
-
-
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -18,9 +14,10 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* index on **username, unique:true**
+> index on **username, unique:true**
 * index on **email, unique: true**
 * index on **session_token, unique true**
+
 
 ## TeaTimes
 
@@ -47,8 +44,11 @@
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
 | name        | string    | not null, unique, indexed |
+| created_at  | datetime  | not null                  |
+| updated_at  | datetime  | not null                  |
 
 * index on **name, unique:true**
+
 
 ## Attendance
 to keep track of users attending a teatime
@@ -59,6 +59,8 @@ to keep track of users attending a teatime
 | teatime_id  | integer   | not null, indexed, foreign key |
 | user_id     | integer   | not null, indexed, foreign key |
 | status      | integer   | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 * index on **teatime_id, unique:true**
 * index on **user_id, unique: true**
