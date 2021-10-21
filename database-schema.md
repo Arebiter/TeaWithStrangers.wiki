@@ -1,11 +1,11 @@
 # Database Schema
 
-***
+
 
 
 ## Users Table
 
-***
+
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -23,7 +23,7 @@
 * index on **session_token, unique true**
 
 ## TeaTimes
-***
+
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
@@ -39,7 +39,7 @@
 * index on **city_id, unique: true**
 
 ## Cities
-***
+
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
@@ -49,7 +49,7 @@
 
 ## Attendance
 to keep track of users attending a teatime
-***
+
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
