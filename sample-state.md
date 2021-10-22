@@ -1,7 +1,7 @@
 # Sample State
 
 ```
-{
+{ json
     entities: {
         teatimes: {
             1: {
