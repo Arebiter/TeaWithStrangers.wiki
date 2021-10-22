@@ -11,6 +11,7 @@
                 location: "somewhere in state island",
                 duration: 120.0,
                 city_id: 1,
+                host_profile_img: "https://somehostingsite.com/"
             },
             2: {
                 id: 2,
@@ -19,6 +20,7 @@
                 location: "near prospect park",
                 duration: 120.0,
                 city_id: 1,
+                host_profile_img: "https://somehostingsite.com/"
             },
             3: {
                 id: 3,
@@ -27,6 +29,7 @@
                 location: "santa monica pier",
                 duration: 120.0,
                 city_id: 2,
+                host_profile_img: "https://somehostingsite.com/"
             }
         },
         cities: {
