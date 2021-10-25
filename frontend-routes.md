@@ -9,13 +9,13 @@
 * ```/teatimes```
   * teaTimesIndex
     * teaTimeIndexItem
-* /users/:userId or /profile
+* ```/users/:userId``` or ```/profile```
   * ProfileComponent
   * teaTimesIndex
     * teaTimeIndexItem
-* /teatimes/new
+* ```/teatimes/new```
   * teaTimeForm
-* /teatimes/:teaTimeId
+* ```/teatimes/:teaTimeId```
   * TeaTimeShow
 * /teaTimes/:teaTimeId/edit
   * TeaTimeForm
