@@ -18,12 +18,13 @@
 * ```PATCH /api/teaTimes/:id``` - edit a teaTime
 * ```DELETE /api/teaTime/:id``` - remove a teaTime
 
-### Questions
--should there be routes for the attendance table? under teaTimes?
-  -GET /api/teaTimes/:id/attendance
-  -could be that looking at a teatime shows a list of attendees
--maybe more nested routes for the user/host - to show events they'd held previously?
-  -GET /api/users/:id/history - gets a list of current and previous teatimes?
-    -then I'd have to store previous teaTimes
+## Questions
+* should there be routes for the attendance table? under teaTimes?
+  * GET /api/teaTimes/:id/attendance
+  * could be that looking at a teatime shows a list of attendees
+* maybe more nested routes for the user/host - to show events they'd held previously?
+  * GET /api/users/:id/history - gets a list of current and previous teatimes?
+    * then I'd have to store previous teaTimes
+
 
 
