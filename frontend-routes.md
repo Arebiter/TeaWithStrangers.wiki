@@ -1,14 +1,14 @@
 # Frontend Routes and Components
 
 * ```/```
-> * homePage
+** homePage
 * ```/login```
->* SessionForm
+** SessionForm
 * ```/signup```
->* SessionForm
+** SessionForm
 * ```/teatimes```
->* teaTimesIndex
->*>* teaTimeIndexItem
+** teaTimesIndex
+*** teaTimeIndexItem
 * /users/:userId or /profile
->* ProfileComponent
+** ProfileComponent
 
