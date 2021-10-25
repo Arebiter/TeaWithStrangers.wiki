@@ -11,4 +11,12 @@
     * teaTimeIndexItem
 * /users/:userId or /profile
   * ProfileComponent
+  * teaTimesIndex
+    * teaTimeIndexItem
+* /teatimes/new
+  * teaTimeForm
+* /teatimes/:teaTimeId
+  * TeaTimeShow
+* /teaTimes/:teaTimeId/edit
+  * TeaTimeForm
 
