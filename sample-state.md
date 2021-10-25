@@ -83,7 +83,7 @@
         ]
     },
     "session": {
-        "currentUderId": 13
+        "currentUserId": 13
     }
 }
 ```
