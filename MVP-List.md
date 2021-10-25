@@ -9,7 +9,7 @@ This is a clone of TeaWithStrangers - a social media application for making gath
 
 3. Teatimes - 2-3 days
 > * logged in users can join available teatimes
-  > * users can view available teatimes
+> * users can view available teatimes
 > * logged in users can host a tea time
 > * hosts are able to create, update, delete teatimes (CRUD)
 
