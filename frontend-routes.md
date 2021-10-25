@@ -17,6 +17,6 @@
   * teaTimeForm
 * ```/teatimes/:teaTimeId```
   * TeaTimeShow
-* /teaTimes/:teaTimeId/edit
+* ```/teaTimes/:teaTimeId/edit```
   * TeaTimeForm
 
