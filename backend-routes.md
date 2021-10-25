@@ -2,16 +2,16 @@
 
 # API Endpoints 
 
-**users**
+### **users**
 * ```GET /api/users``` - gets user information for all displayed teaTimes
 * ```GET /api/users/:id``` - returns information on single user
 * ```POST /api/users``` - sign up
 
-**session**
+### **session**
 * ```POST /api/session``` - log in 
 * ```DELETE /api/session``` - log out
 
-**teaTimes**
+### **teaTimes**
 * ```GET /api/teaTimes``` - list of all teaTimes
 * ```GET /api/teaTimes/:id``` - return single teaTime
 * ```POST /api/teaTimes``` - creates teaTime
