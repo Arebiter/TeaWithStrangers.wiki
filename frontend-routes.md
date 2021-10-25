@@ -10,14 +10,14 @@
   * SessionForm
 * ```/teatimes```
   * teaTimesIndex
-    * teaTimeIndexItem
+    * teaTimesIndexItem
 * ```/teatimes#:cityName```
   * teaTimesIndex
-    * teaTimeIndexItem
+    * teaTimesIndexItem
 * ```/users/:userId``` or ```/profile```
   * ProfileComponent
   * teaTimesIndex
-    * teaTimeIndexItem
+    * teaTimesIndexItem
 * ```/teatimes/new```
   * teaTimeForm
 * ```/teatimes/:teaTimeId```
