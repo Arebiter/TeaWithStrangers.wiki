@@ -9,6 +9,9 @@
 * ```/teatimes```
   * teaTimesIndex
     * teaTimeIndexItem
+* ```/teatimes#:cityName```
+  * teaTimesIndex
+    * teaTimeIndexItem
 * ```/users/:userId``` or ```/profile```
   * ProfileComponent
   * teaTimesIndex
