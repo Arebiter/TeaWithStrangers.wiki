@@ -4,6 +4,8 @@
   * homePage
 * ```/login```
   * SessionForm
+* ```/about```
+  * aboutPage
 * ```/signup```
   * SessionForm
 * ```/teatimes```
