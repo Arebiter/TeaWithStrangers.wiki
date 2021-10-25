@@ -8,7 +8,7 @@
   * SessionForm
 * ```/teatimes```
   * teaTimesIndex
-  * teaTimeIndexItem
+    * teaTimeIndexItem
 * /users/:userId or /profile
   * ProfileComponent
 
