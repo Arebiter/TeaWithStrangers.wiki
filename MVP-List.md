@@ -14,18 +14,26 @@ This is a clone of TeaWithStrangers - a social media application for making gath
 > * hosts are able to create, update, delete teatimes (CRUD)
 
 4. Cities - 2 days
-> * users can search for teatimes by city
-> * premade list of cities to choose from, hosts are able to add cities when making a new teatime
+> * filters available TeaTimes by the host's city
+> * Users can click on a city in the given list of cities - available cities depend on hosted TeaTimes
+> * Hosts are able to add to the available cities when creating a TeaTime
 
 5. Users profile - 2 days
 > * lists events logged in user has joined/hosted
-> * gives the ability to edit user information - bonus
-> * users can review their hosts - bonus
+> * gives the ability to edit user information
 
 6. CSS - 2-3 days
 > * get canva images and match the website's aesthetic as closely as possible
 
+
 7. Production README - 0.5days
+
+# Bonus
+1. Users
+> * users can review their hosts - bonus
+
+2. CSS
+>* add more graphic elements to the site - revolving gallery at top, behind the site's tagline
 
 
 
