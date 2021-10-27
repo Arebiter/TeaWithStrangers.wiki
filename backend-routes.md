@@ -23,7 +23,6 @@
 
 ### **Reviews**
 * ```GET /api/users/:id/reviews``` - shows all reviews a user had made
-* ```GET /api/users/:id/reviews``` - how to show reviews for a certain host???
 * ```POST /api/reviews``` - creates a review
 * ```GET /api/reviews/:id``` - return single review
 * ```PATCH /api/reviews/:id``` - edit a review
