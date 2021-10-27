@@ -20,7 +20,7 @@
   * teaTimesIndex
     * teaTimesIndexItem
   * reviewsIndex
-    *reviewsIndexItem
+    * reviewsIndexItem
 
 * ```/teatimes/new```
   * teaTimeForm
