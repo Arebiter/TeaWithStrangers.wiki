@@ -1,7 +1,7 @@
 # Database Schema
 
 
-## Users Table
+## ```users_table```
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -19,7 +19,7 @@
 * index on **session_token, unique true**
 
 
-## TeaTimes
+## ```tea_times```
 
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
@@ -27,6 +27,7 @@
 | host_id     | integer   | not null, indexed, foreign key |
 | location    | string    | not null                       |
 | start_time  | datetime  | not null                       |
+| end_time    | datetime  | not null                       |
 | duration    | float     | not null                       |
 | city_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
@@ -38,7 +39,7 @@
 * **city_id** references **cities**
 
 
-## Cities
+## ```cities```
 
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
@@ -50,7 +51,7 @@
 * index on **name, unique:true**
 
 
-## Attendance
+## ```attendance```
 to keep track of users attending a teatime
 
 | column name | data type | details                        |
@@ -66,7 +67,7 @@ to keep track of users attending a teatime
 * **teatime_id** references **TeaTime**
 * **users_id** references **users table**
 
-## Reviews
+## ```reviews```
 to show reviews of a host
 
 | column name | data type | details                        |
