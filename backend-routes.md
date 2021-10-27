@@ -21,10 +21,15 @@
 * ```PATCH /api/teaTimes/:id``` - edit a teaTime
 * ```DELETE /api/teaTime/:id``` - remove a teaTime
 
+### **Reviews**
+* ```GET /api/users/:id/reviews``` - shows all reviews a user had made
+* ```GET /api/users/:id/reviews``` - how to show reviews for a certain host???
+* ```POST /api/reviews``` - creates a review
+* ```GET /api/reviews/:id``` - return single review
+* ```PATCH /api/reviews/:id``` - edit a review
+* ```DELETE /api/reviews/:id``` - remove a review
+
 ## Questions
-* should there be routes for the attendance table? under teaTimes?
-  * GET /api/teaTimes/:id/attendance
-  * could be that looking at a teatime shows a list of attendees
 * maybe more nested routes for the user/host - to show events they'd held previously?
   * GET /api/users/:id/history - gets a list of current and previous teatimes?
     * then I'd have to store previous teaTimes
