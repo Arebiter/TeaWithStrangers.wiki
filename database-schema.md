@@ -1,7 +1,7 @@
 # Database Schema
 
 
-## ```users_table```
+## ```users```
 
 | column name     | data type | details                   |
 |-----------------|-----------|---------------------------|
@@ -11,6 +11,7 @@
 | session_token   | string    | not null, indexed, unique |
 | first_name      | string    | not null                  |
 | last_name       | string    | not null                  |
+| bio             | text      | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -37,7 +38,7 @@
 
 * index on ```host_id, unique:true```
 * index on ```city_id, unique: true```
-* ```host_id``` references ```users table```
+* ```host_id``` references ```users```
 * ```city_id``` references ```cities```
 
 
@@ -61,13 +62,12 @@ to keep track of users attending a teatime
 | id          | integer   | not null, primary key          |
 | teatime_id  | integer   | not null, indexed, foreign key |
 | user_id     | integer   | not null, indexed, foreign key |
-| status      | integer   | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * index on ```[teatime_id, user_id]. unique: true``` - this would need to be a unique combination
-* ```teatime_id``` references ```tea_time```
-* ```users_id``` references ```users_table```
+* ```teatime_id``` references ```tea_times```
+* ```user_id``` references ```users```
 
 ## ```reviews```
 to show reviews of a host
@@ -84,7 +84,8 @@ to show reviews of a host
 | updated_at  | datetime  | not null                       |
 
 * index on ```[teatime_id, host_id]. unique: true``` - this would need to be a unique combination
-* ```teatime_id``` references ```tea_time```
-* ```users_id``` references ```users_table```
-* ```host_id``` references ```users_table```
+* index on ```user_id```
+* ```teatime_id``` references ```tea_times```
+* ```user_id``` references ```users```
+* ```host_id``` references ```users``` - not sure about this 
 
