@@ -80,8 +80,6 @@ to show reviews of a host
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* index on **host_id, unique:true**
-* index on **user_id, unique:true**
 * index on **[teatime_id, host_id]. unique: true** - this would need to be a unique combination
 * **teatime_id** references **TeaTime**
 * **users_id** references **users table**
