@@ -62,13 +62,28 @@ to keep track of users attending a teatime
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* index on **teatime_id, unique:true**
-* index on **user_id, unique: true**
-
-or?
-
 * index on **[teatime_id, user_id]. unique: true** - this would need to be a unique combination
 * **teatime_id** references **TeaTime**
 * **users_id** references **users table**
 
+## Reviews
+to show reviews of a host
+
+| column name | data type | details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null, primary key          |
+| teatime_id  | integer   | not null, indexed, foreign key |
+| user_id     | integer   | not null, indexed, foreign key |
+| host_id     | integer   | not null, indexed, foreign key |
+| rating      | integer   | not null                       |
+| review      | text      | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+
+* index on **host_id, unique:true**
+* index on **user_id, unique:true**
+* index on **[teatime_id, host_id]. unique: true** - this would need to be a unique combination
+* **teatime_id** references **TeaTime**
+* **users_id** references **users table**
+* **host_id** references **users table**
 
