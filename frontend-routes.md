@@ -1,40 +1,40 @@
 # Frontend Routes and Components
 
 * ```/```
-  * homePage
+  * ```homePage```
 * ```/login```
-  * SessionForm
+  * ```SessionForm```
 * ```/about```
-  * aboutPage
+  * ```aboutPage```
 * ```/signup```
-  * SessionForm
+  * ```SessionForm```
 * ```/teatimes```
-  * teaTimesIndex
-    * teaTimesIndexItem
+  * ```teaTimesIndex```
+    * ```teaTimesIndexItem```
 * ```/teatimes#:cityName``` - filters through teaTimes based on city Id
-  * teaTimesIndex
-    * teaTimesIndexItem
+  * ```teaTimesIndex```
+    * ```teaTimesIndexItem```
 
 * ```/users/:userId``` or ```/profile```
-  * ProfileComponent
-  * teaTimesIndex
-    * teaTimesIndexItem
-  * reviewsIndex
-    * reviewsIndexItem
+  * ```ProfileComponent```
+  * ```teaTimesIndex```
+    * ```teaTimesIndexItem```
+  * ```reviewsIndex```
+    * ```reviewsIndexItem```
 
 * ```/teatimes/new```
-  * teaTimeForm
+  * ```teaTimeForm```
 * ```/teatimes/:teaTimeId```
-  * TeaTimeShow
+  * ```TeaTimeShow```
 * ```/teaTimes/:teaTimeId/edit```
-  * TeaTimeForm
-* ```/reviews/new```
+  * ```TeaTimeForm```
 
-  * reviewForm
+* ```/reviews/new```
+  * ```reviewForm```
 * ```/reviews/:reviewId```
-  * reviewShow
+  * ```reviewShow```
 * ```/review/:reviewId/edit```
-  * reviewForm
+  * ```reviewForm```
 
 
 
