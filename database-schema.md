@@ -75,7 +75,6 @@ to show reviews of a host
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| teatime_id  | integer   | not null, indexed, foreign key |
 | user_id     | integer   | not null, indexed, foreign key |
 | host_id     | integer   | not null, indexed, foreign key |
 | rating      | integer   | not null                       |
@@ -83,9 +82,8 @@ to show reviews of a host
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* index on ```[teatime_id, host_id]. unique: true``` - this would need to be a unique combination
-* index on ```user_id```
-* ```teatime_id``` references ```tea_times```
+* index on ```[user_id, host_id]. unique: true``` - this would need to be a unique combination - a user can only review a host once?
 * ```user_id``` references ```users```
-* ```host_id``` references ```users``` - not sure about this 
+* ```host_id``` references ```users```
+* a host can be reviewed, the review belongs to the user who makes the review
 
