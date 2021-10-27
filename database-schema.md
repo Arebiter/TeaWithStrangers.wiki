@@ -35,10 +35,10 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* index on **host_id, unique:true**
-* index on **city_id, unique: true**
-* **host_id** references **users table**
-* **city_id** references **cities**
+* index on ```host_id, unique:true```
+* index on ```city_id, unique: true```
+* ```host_id``` references ```users table```
+* ```city_id``` references ```cities```
 
 
 ## ```cities```
@@ -50,7 +50,7 @@
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
-* index on **name, unique:true**
+* index on ```name, unique:true```
 
 
 ## ```attendance```
