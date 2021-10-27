@@ -14,9 +14,9 @@
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* index on **username, unique:true**
-* index on **email, unique: true**
-* index on **session_token, unique true**
+* index on ```username, unique:true```
+* index on ```email, unique: true```
+* index on ```session_token, unique true```
 
 
 ## ```tea_times```
@@ -26,6 +26,8 @@
 | id          | integer   | not null, primary key          |
 | host_id     | integer   | not null, indexed, foreign key |
 | location    | string    | not null                       |
+| latitude    | float     | not null                       |
+| longitude   | float     | not null                       |
 | start_time  | datetime  | not null                       |
 | end_time    | datetime  | not null                       |
 | duration    | float     | not null                       |
@@ -63,9 +65,9 @@ to keep track of users attending a teatime
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* index on **[teatime_id, user_id]. unique: true** - this would need to be a unique combination
-* **teatime_id** references **TeaTime**
-* **users_id** references **users table**
+* index on ```[teatime_id, user_id]. unique: true``` - this would need to be a unique combination
+* ```teatime_id``` references ```tea_time```
+* ```users_id``` references ```users_table```
 
 ## ```reviews```
 to show reviews of a host
@@ -81,8 +83,8 @@ to show reviews of a host
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-* index on **[teatime_id, host_id]. unique: true** - this would need to be a unique combination
-* **teatime_id** references **TeaTime**
-* **users_id** references **users table**
-* **host_id** references **users table**
+* index on ```[teatime_id, host_id]. unique: true``` - this would need to be a unique combination
+* ```teatime_id``` references ```tea_time```
+* ```users_id``` references ```users_table```
+* ```host_id``` references ```users_table```
 
