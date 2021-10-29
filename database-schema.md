@@ -10,8 +10,8 @@
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | first_name      | string    | not null                  |
-| last_name       | string    | not null                  |
-| bio             | text      | not null                  |
+| last_name       | string    |                           |
+| bio             | text      |                           |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
