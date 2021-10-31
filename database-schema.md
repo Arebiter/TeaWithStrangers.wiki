@@ -27,8 +27,6 @@
 | id          | integer   | not null, primary key          |
 | host_id     | integer   | not null, indexed, foreign key |
 | location    | string    | not null                       |
-| latitude    | float     | not null                       |
-| longitude   | float     | not null                       |
 | start_time  | datetime  | not null                       |
 | end_time    | datetime  | not null                       |
 | duration    | float     | not null                       |
