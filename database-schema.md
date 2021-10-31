@@ -12,6 +12,7 @@
 | first_name      | string    | not null                  |
 | last_name       | string    |                           |
 | bio             | text      |                           |
+| city_id         | integer   | indexed, foreign key      |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
