@@ -2,7 +2,7 @@
 
 'Auth'
 * `/`
-  * `homePage`
+  * `splash`
 * `/login`
   * `SessionForm`
 * `/about`
