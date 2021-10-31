@@ -12,7 +12,6 @@
 | first_name      | string    | not null                  |
 | last_name       | string    |                           |
 | bio             | text      |                           |
-| city_name       | string    | not null                  |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
@@ -30,6 +29,8 @@
 | start_time  | datetime  | not null                       |
 | end_time    | datetime  | not null                       |
 | duration    | float     | not null                       |
+| city_id     | integer   | not null, indexed, foreign key |
+| host_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
@@ -44,8 +45,7 @@
 | column name | data type | details                   |
 |-------------|-----------|---------------------------|
 | id          | integer   | not null, primary key     |
-| host_id     | integer   | not null, indexed, foreign key |
-| teatime_id  | integer   | not null, indexed, foreign key |
+| city_name   | string    | not null                  |
 | created_at  | datetime  | not null                  |
 | updated_at  | datetime  | not null                  |
 
