@@ -7,7 +7,7 @@
 
 ### **users**
 * ```GET /api/users``` - gets user information for all displayed teaTimes
-* ```GET /api/users/:id``` - returns information on single user
+* ```GET /api/users/:user_id``` - returns information on single user
 * ```POST /api/users``` - sign up
 
 ### **session**
@@ -16,19 +16,23 @@
 
 ### **teaTimes**
 * ```GET /api/teaTimes``` - list of all teaTimes
-* ```GET /api/teaTimes/:id``` - return single teaTime
+* ```GET /api/teaTimes/:teatTime_id``` - return single teaTime
 * ```POST /api/teaTimes``` - creates teaTime
-* ```PATCH /api/teaTimes/:id``` - edit a teaTime
-* ```DELETE /api/teaTime/:id``` - remove a teaTime
+* ```PATCH /api/teaTimes/:teatTime_id``` - edit a teaTime
+* ```DELETE /api/teaTime/:teatTime_id``` - remove a teaTime
+
+### **enrollments**
 * ```POST /api/teaTime/:id/attend``` - attend a teaTime
+* ```POST /api/attendance/attendance_id``` - attend a teaTime
+
 
 
 ### **Reviews**
 * ```GET /api/users/:id/reviews``` - shows all reviews a user had made
 * ```POST /api/reviews``` - creates a review
-* ```GET /api/reviews/:id``` - return single review
-* ```PATCH /api/reviews/:id``` - edit a review
-* ```DELETE /api/reviews/:id``` - remove a review
+* ```GET /api/reviews/:review_id``` - return single review
+* ```PATCH /api/reviews/:review_id``` - edit a review
+* ```DELETE /api/reviews/:review_id``` - remove a review
 
 ## Questions
 * maybe more nested routes for the user/host - to show events they'd held previously?
