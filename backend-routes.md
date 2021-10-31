@@ -20,6 +20,8 @@
 * ```POST /api/teaTimes``` - creates teaTime
 * ```PATCH /api/teaTimes/:id``` - edit a teaTime
 * ```DELETE /api/teaTime/:id``` - remove a teaTime
+* ```POST /api/teaTime/:id/attend``` - attend a teaTime
+
 
 ### **Reviews**
 * ```GET /api/users/:id/reviews``` - shows all reviews a user had made
