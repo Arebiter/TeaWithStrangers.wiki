@@ -29,7 +29,7 @@
 * `/teatimes/:teaTimeId`
   * `TeaTimeShow`
 * `/teaTimes/:teaTimeId/edit`
-  * `TeaTimeForm```
+  * `TeaTimeForm`
 
 * `/reviews/new`
   * `reviewForm`
