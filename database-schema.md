@@ -25,7 +25,6 @@
 | column name | data type | details                        |
 |-------------|-----------|--------------------------------|
 | id          | integer   | not null, primary key          |
-| host_id     | integer   | not null, indexed, foreign key |
 | location    | string    | not null                       |
 | start_time  | datetime  | not null                       |
 | end_time    | datetime  | not null                       |
