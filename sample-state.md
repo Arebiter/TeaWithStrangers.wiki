@@ -24,6 +24,7 @@
                 "latitude": 40,
                 "longitude": 75,
                 "duration": 120.0,
+                "description": "stuff to do",
                 "city_id": 1,
                 "attending_users": [3,12,20]  //references users table
             },
@@ -36,6 +37,7 @@
                 "latitude": 40,
                 "longitude": 74,
                 "duration": 120.0,
+                "description": "stuff to do",
                 "city_id": 1,          
                 "attending_users": [5,13] 
             },
@@ -48,6 +50,7 @@
                 "latitude": 33,
                 "longitude": 118,
                 "duration": 120.0,
+                "description": "stuff to do",
                 "city_id": 2,        
                 "attending_users": [2] 
             }
