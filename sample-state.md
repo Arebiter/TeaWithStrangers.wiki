@@ -11,6 +11,7 @@
             "last_name": "Dharmasena",
             "bio": "I like to host things",
             "reviews": [1,2] //references reviews table
+            "profile_img": "https://somehostingsite.com/",
             //is this information needed?
         },
         "teatimes": {
@@ -24,7 +25,6 @@
                 "longitude": 75,
                 "duration": 120.0,
                 "city_id": 1,
-                "host_profile_img": "https://somehostingsite.com/",
                 "attending_users": [3,12,20]  //references users table
             },
             "2": {
@@ -36,8 +36,7 @@
                 "latitude": 40,
                 "longitude": 74,
                 "duration": 120.0,
-                "city_id": 1,
-                "host_profile_img": "https://somehostingsite.com/",
+                "city_id": 1,          
                 "attending_users": [5,13] 
             },
             "3": {
@@ -49,8 +48,7 @@
                 "latitude": 33,
                 "longitude": 118,
                 "duration": 120.0,
-                "city_id": 2,
-                "host_profile_img": "https://somehostingsite.com/",
+                "city_id": 2,        
                 "attending_users": [2] 
             }
         },
