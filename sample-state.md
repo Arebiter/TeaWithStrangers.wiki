@@ -20,10 +20,7 @@
                 "host_id": 13,
                 "start_time": "2021-11-25T12:00:00",
                 "end_time": "2021-11-25T14:00:00",
-                "location": "somewhere in state island",
-                "latitude": 40,
-                "longitude": 75,
-                "duration": 120.0,
+                "location": "somewhere in staten island",      
                 "description": "stuff to do",
                 "city_id": 1,
                 "attending_users": [3,12,20]  //references users table
@@ -34,9 +31,6 @@
                 "start_time": "2021-11-25T12:00:00",
                 "end_time": "2021-11-25T14:00:00",
                 "location": "near prospect park",
-                "latitude": 40,
-                "longitude": 74,
-                "duration": 120.0,
                 "description": "stuff to do",
                 "city_id": 1,          
                 "attending_users": [5,13] 
@@ -47,9 +41,6 @@
                 "start_time": "2021-11-25T12:00:00",
                 "end_time": "2021-11-25T14:00:00",
                 "location": "santa monica pier",
-                "latitude": 33,
-                "longitude": 118,
-                "duration": 120.0,
                 "description": "stuff to do",
                 "city_id": 2,        
                 "attending_users": [2] 
