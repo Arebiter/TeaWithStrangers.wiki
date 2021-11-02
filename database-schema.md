@@ -28,7 +28,6 @@
 | location    | string    | not null                       |
 | start_time  | datetime  | not null                       |
 | end_time    | datetime  | not null                       |
-| duration    | float     | not null                       |
 | city_id     | integer   | not null, indexed, foreign key |
 | host_id     | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
