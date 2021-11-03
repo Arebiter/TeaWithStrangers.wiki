@@ -16,10 +16,10 @@
 
 ### **teaTimes**
 * ```GET /api/teaTimes``` - list of all teaTimes
-* ```GET /api/teaTimes/:teatTime_id``` - return single teaTime
+* ```GET /api/teaTimes/:teaTime_id``` - return single teaTime
 * ```POST /api/teaTimes``` - creates teaTime
-* ```PATCH /api/teaTimes/:teatTime_id``` - edit a teaTime
-* ```DELETE /api/teaTime/:teatTime_id``` - remove a teaTime
+* ```PATCH /api/teaTimes/:teaTime_id``` - edit a teaTime
+* ```DELETE /api/teaTime/:teaTime_id``` - remove a teaTime
 
 ### **enrollments**
 * ```POST /api/teaTime/:id/attend``` - attend a teaTime
