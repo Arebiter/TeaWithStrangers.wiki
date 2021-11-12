@@ -17,7 +17,6 @@ This is a clone of TeaWithStrangers - a social media application for making gath
 4. Cities - 2 days
 > * filters available TeaTimes by the host's city
 > * Users can click on a city in the given list of cities - available cities depend on hosted TeaTimes
-> * Hosts are able to add to the available cities when creating a TeaTime
 
 5. Users profile - 3 days
 > * lists events logged in user has joined/hosted
