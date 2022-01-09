@@ -56,7 +56,7 @@
                 "name": "Los Angeles"
             }
         },
-        "attendance": { //may not need this any more - with the attendance row for tea times slice of state
+        "attendance": { 
             "1": {
                 "id": 1,
                 "teatime_id": 2,
@@ -76,7 +76,7 @@
                 "status": 1
             }
         },
-        "reviews":{ //may not need this because of reviews row in users slice of state
+        "reviews":{ 
             "1": {
                 "id": 1,
                 "user_id": 13,
